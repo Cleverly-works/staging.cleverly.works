@@ -1,0 +1,19 @@
+__turbopack_load_page_chunks__("/dashboard/assets/view", [
+  "static/chunks/35iz0i1ipg9ey.js",
+  "static/chunks/1xrn8yoli3vfk.js",
+  "static/chunks/2bn1bp598b0s1.js",
+  "static/chunks/2vlkze-ltff7q.js",
+  "static/chunks/2z-hpigfepum4.js",
+  "static/chunks/3caannlx_fn2f.js",
+  "static/chunks/0d43d4jj2v8c4.js",
+  "static/chunks/3lvo7dvdpliw4.js",
+  "static/chunks/2durwcv4m1fx_.js",
+  "static/chunks/0t-pvmgtlissi.js",
+  "static/chunks/1my_j0fw10bjn.js",
+  "static/chunks/2etuvti-xx6-f.js",
+  "static/chunks/0xxws6wjm1s1y.js",
+  "static/chunks/2ji70msp1q378.js",
+  "static/chunks/08nbm2gcrikl7.js",
+  "static/chunks/0svyremzj64-k.js",
+  "static/chunks/turbopack-0lfodk6lztsz3.js"
+])
